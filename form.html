@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body>
+        <div class="header">
+            <div class="logo">
+                <img src="images/logo.jpg " height="200" width="200"
+                alt="A CMU Student's Guide to Pittsburgh Food"/>
+            </div>
+            <div class="navbar">
+                <a href="index.html">Home</a>
+                <a href="images.html">Gallery</a>
+                <a href="table.html">List</a>
+                <a href="form.html">Contact</a>
+                <a href="map.html">Map</a>
+            </div>
+        </div>
+        <h1>Suggestions? Fill This Out!</h1>
+        <form>
+            <div>
+                <label for="name">Your Name:</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+            </div>
+        
+            <div>
+                <label for="email">Your Email:</label><br>
+                <input type="email" id="email" required><br><br>
+            </div>
+            <div>
+                <label for="rating">How many times have you been there?</label><br>
+                <input type="number" id="rating"><br><br>
+            </div>
+            
+            <div>
+                <label>Cuisine Type:</label><br>
+                <select id="click">
+                    <option value="thai">Thai</option>
+                    <option value="italian">Italian</option>
+                    <option value="american">American</option>
+                    <option value="mexican">Mexican</option>
+                    <option value="japanese">Japanese</option>
+                    <option value="korean">Korean</option>
+                    <option value="french">French</option>
+                    <option value="chinese">Chinese</option>
+                    <option value="dessert">Dessert</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+            <h2>Good for:</h2>
+            <div class="checkboxes">
+                <input type="checkbox" id="lunch">
+                <label for="lunch">Lunch</label><br>
+                <input type="checkbox" id="dinner">
+                <label for="dinner">Dinner</label><br>
+                <input type="checkbox" id="brunch">
+                <label for="brunch">Brunch</label><br><br>
+                <input type="checkbox" id="dessert">
+                <label for="dessert">Dessert</label><br><br>
+                <input class=click type="submit" value="Submit">
+            </div>
+        </form>

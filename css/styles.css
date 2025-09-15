@@ -1,0 +1,186 @@
+* {
+    font-family:'Palatino', sans-serif;
+}
+
+/*Header*/
+.header{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid black;
+    height:200px;
+}
+:link { /*unvisited link*/
+    color: rgb(188, 225, 188);
+    text-decoration: none;
+    padding: 14px 25px;
+    text-align: center;
+    border: 2px solid rgb(0, 100, 0);
+    border-radius: 6px;
+    background-color: rgb(117, 183, 117);
+}
+
+.logo{
+    padding-left:50px;
+    padding-top: 0px;
+}
+
+.navbar {
+    font-size: 30px;
+    font-weight: bold;
+    display:flex;
+    justify-content: space-between;
+    color:rgb(10, 117, 34);
+    width: 800px;
+    height: 70px;
+    padding-top: 50px;
+    padding-right:50px;
+    padding-left:25px;
+}
+
+/*Body*/
+[class^="row"] { /*organize all rows of pictures the same*/
+    display:flex;
+    justify-content: space-around;
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+    img {
+        margin: 10px;
+        width: 300px;
+        height: 250px;
+    }
+}
+
+[class^="caption"] { /*organize all rows of captions the same*/
+    display:flex;
+    justify-content: space-around;
+    flex-direction: row;
+    font-size: 18px;
+    font-style: italic;
+    color: rgb(3, 56, 3);
+    font-weight: bold;
+    margin-top:0px;
+    padding-top:0px;
+}
+
+.examples { /*evenly space samples on home page*/
+    display: flex;
+    justify-content: space-around;
+}
+form { 
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 80%;
+    margin-left: 70px;
+}
+
+form div{ /*structure sections of form similarly*/
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-left: 150px;
+    margin-right: 50px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 20px;
+    border: 2px solid rgb(16, 87, 30);
+    border-radius: 6px;
+    background-color: rgb(220, 255, 220);
+    color: rgb(3, 56, 3);
+    font-size: 18px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/*style all headers the same*/
+h1 { 
+    font-size: 36px;
+    color: rgb(61, 138, 78);
+    text-align: center;
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 28px;
+    color: rgb(35, 75, 43);
+    text-align: center;
+    font-weight: bold;
+}
+
+.map {
+    display: flex;
+    justify-content: center;
+    margin:20px;
+    iframe {
+        width: 800px;
+        height: 600px;
+        border: 2px solid rgb(16, 87, 30);
+        border-radius: 6px;
+    }
+    
+}
+
+p { /*large chunks of text*/
+    width: 80%;
+    margin-bottom: 10px;
+    margin-left: auto;
+    margin-right: auto;
+
+    padding: 20px;
+    font-size: 20px;
+    color:rgb(3, 56, 3);
+    background-color: rgb(220, 255, 220);
+    border-color: rgb(16, 87, 30);
+    border-width: 2px;
+    border-style: solid;
+
+}
+
+table { /*organize table*/
+    display: flex;
+    justify-content: space-around;
+    place-content: 20px;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    border: 2px solid rgb(16, 87, 30);
+    border-radius: 6px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    padding: 20px;
+    font-size: 18px;
+    background-color: rgb(220, 255, 220);
+    color: rgb(3, 56, 3);
+    th { /*titles*/
+        padding: 15px;
+        font-size: 22px;
+        font-weight: bold;
+        margin:20px
+    }
+    td { /*each cell*/
+        padding: 15px;
+        margin:20px;
+        text-align: center;
+        border: 2px solid rgb(16, 87, 30);
+        background-color: rgb(4, 58, 4);
+        color: rgb(201, 241, 205);
+    }
+}
+
+/*Footer*/
+footer { /*bottom part of home*/
+    text-align: center;
+    font-size: 20px;
+    color: rgb(66, 2, 2);
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 20px;
+    font-style:italic;
+    border-top: 2px solid #151414;
+}
+
+
